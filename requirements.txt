@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+celery
+redis
+httpx
+python-multipart
+gradio
+diffusers
+torch
+transformers
+Pillow
+opencv-python
+accelerate
+safetensors
+openai
